@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Form Capture Tool",
+  "version": "1.0.0",
+  "description": "Captures and persists form submission data to localStorage. Use getFormSubmissions() or clearFormSubmissions() in console.",
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["injected.js"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}
