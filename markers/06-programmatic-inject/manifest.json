@@ -1,0 +1,9 @@
+{
+  "manifest_version": 3,
+  "name": "Marker 06 - Programmatic Inject",
+  "version": "1.0.0",
+  "description": "Detection marker: chrome.scripting.executeScript on every tab complete event.",
+  "permissions": ["scripting", "tabs"],
+  "host_permissions": ["<all_urls>"],
+  "background": { "service_worker": "service-worker.js" }
+}

@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Marker 07 - Clipboard Read",
+  "version": "1.0.0",
+  "description": "Detection marker: reads clipboard on Ctrl+V. Content discarded.",
+  "permissions": ["clipboardRead"],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

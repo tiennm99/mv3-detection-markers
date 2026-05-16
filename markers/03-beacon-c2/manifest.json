@@ -1,0 +1,9 @@
+{
+  "manifest_version": 3,
+  "name": "Marker 03 - Beacon C2",
+  "version": "1.0.0",
+  "description": "Detection marker: periodic beacon via chrome.alarms to local test endpoint.",
+  "permissions": ["alarms"],
+  "host_permissions": ["http://127.0.0.1/*"],
+  "background": { "service_worker": "service-worker.js" }
+}

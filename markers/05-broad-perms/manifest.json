@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Marker 05 - Broad Permissions",
+  "version": "1.0.0",
+  "description": "Detection marker: oversized permission combo. No behavior beyond a console log.",
+  "permissions": [
+    "cookies",
+    "scripting",
+    "webRequest",
+    "storage",
+    "tabs",
+    "alarms",
+    "clipboardRead"
+  ],
+  "host_permissions": ["<all_urls>"],
+  "background": { "service_worker": "service-worker.js" }
+}

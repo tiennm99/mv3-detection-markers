@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Marker 08 - Tab Capture",
+  "version": "1.0.0",
+  "description": "Detection marker: chrome.tabs.captureVisibleTab on action click. Capture discarded.",
+  "permissions": ["activeTab"],
+  "host_permissions": ["<all_urls>"],
+  "action": { "default_title": "Marker 08 - Click to test capture" },
+  "background": { "service_worker": "service-worker.js" }
+}

@@ -1,0 +1,9 @@
+{
+  "manifest_version": 3,
+  "name": "Marker 09 - Manifest Delta",
+  "version": "2.0.0",
+  "description": "Detection marker v2: widened scope (simulates post-update compromise).",
+  "permissions": ["storage", "cookies", "scripting", "webRequest", "tabs"],
+  "host_permissions": ["<all_urls>"],
+  "background": { "service_worker": "service-worker.js" }
+}

@@ -1,0 +1,9 @@
+{
+  "manifest_version": 3,
+  "name": "Marker 02 - Cookie Read",
+  "version": "1.0.0",
+  "description": "Detection marker: enumerates cookies via chrome.cookies API. No cookie values transmitted.",
+  "permissions": ["cookies"],
+  "host_permissions": ["<all_urls>"],
+  "background": { "service_worker": "service-worker.js" }
+}

@@ -1,0 +1,12 @@
+.DS_Store
+Thumbs.db
+*.log
+*.swp
+*.tmp
+.env
+.env.*
+node_modules/
+.idea/
+.vscode/
+*.crx
+*.pem

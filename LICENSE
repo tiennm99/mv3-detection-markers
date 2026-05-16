@@ -1,0 +1,47 @@
+MIT License
+
+Copyright (c) 2026 <author>
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+------------------------------------------------------------------------------
+EDUCATIONAL-USE NOTICE
+------------------------------------------------------------------------------
+
+This Software is provided for EDUCATIONAL and DEFENSIVE SECURITY TESTING
+purposes only. The benign detection markers contained herein are designed to
+validate browser-extension security scanners and contain no working
+credential-theft, exfiltration, or surveillance logic.
+
+By using the Software you agree:
+
+1. You will only load these markers in browser profiles, devices, and networks
+   that you own, or for which you have explicit written authorization to test.
+2. You will not use the Software to harass, deceive, defraud, surveil, or
+   cause harm to any person or system.
+3. You are solely responsible for ensuring your use of the Software complies
+   with all applicable laws, regulations, employer policies, and the terms of
+   service of any browser, platform, or service involved.
+4. You assume all risk associated with the Software, including but not limited
+   to data loss, account suspension, EDR/AV quarantine actions, and any other
+   adverse consequence.
+
+------------------------------------------------------------------------------
+DISCLAIMER
+------------------------------------------------------------------------------
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
